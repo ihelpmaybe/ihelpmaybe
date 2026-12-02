@@ -25,6 +25,9 @@
   <a href="https://ihelpmaybe.github.io/donate.json">
     <img src="https://img.shields.io/badge/tip_jar-PLS-111111?style=for-the-badge&labelColor=000000&color=e6b84d" alt="Tip jar" />
   </a>
+  <a href="https://x.com/StakeHEX5555">
+    <img src="https://img.shields.io/badge/X-@StakeHEX5555-111111?style=for-the-badge&labelColor=000000&color=1d9bf0" alt="X @StakeHEX5555" />
+  </a>
 </p>
 
 ---
